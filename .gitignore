@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Sesión de WhatsApp y datos en vivo (NUNCA subir: contiene la sesión
+# vinculada y las bases de datos JSON de la operación real)
+.wwebjs_auth/
+taos-datos.json
+taos-flota.json
+*.tmp
+
+# Variables de entorno reales (las de ejemplo viven en .env.example)
+.env
+.env.*
+
+# Registros y sistema
+*.log
+.DS_Store
+Thumbs.db
